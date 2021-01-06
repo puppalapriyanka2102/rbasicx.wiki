@@ -1,0 +1,2 @@
+Welcome to the rbasicx wiki!
+R is the most popular programming language used for implementing statistics/ data analytics/ data science and machine learning. We are going to work on various packages used in r-programming. 
